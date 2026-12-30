@@ -1,0 +1,63 @@
+name: bifi-wukong-admin
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: "run id"
+        required: false
+        default: "bifi-20261230-manual"
+      duration_sec:
+        description: "duration seconds"
+        required: false
+        default: "3600"
+      egress_mode:
+        description: "direct | vpn"
+        required: false
+        default: "vpn"
+permissions:
+  contents: write
+concurrency:
+  group: bifi-wukong-admin
+  cancel-in-progress: false
+jobs:
+  strike:
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    env:
+      RUN_ID: ${{ inputs.run_id }}
+      DURATION_MS: ${{ fromJSON(inputs.duration_sec) * 1000 }}
+      SUPABASE_REFRESH: ${{ secrets.SUPABASE_REFRESH }}
+      TARGET_ACCESS: ${{ secrets.TARGET_ACCESS }}
+      HELIO_FID: ${{ secrets.HELIO_FID }}
+      HELIO_SECRET: ${{ secrets.HELIO_SECRET }}
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Fetch latest proxy pool
+        run: |
+          curl -fsSL -m 15 https://raw.githubusercontent.com/CMCreators237/bifi-qilin-egress/main/proxies.txt -o proxies.new || true
+          if [ -s proxies.new ] && grep -q ':' proxies.new; then mv proxies.new proxies.txt; fi
+          echo "proxy_pool_lines=$(wc -l < proxies.txt 2>/dev/null || echo 0)"
+      - name: Install undici
+        run: npm i --no-save undici@6 >/dev/null
+      - name: Optional FastVPN egress
+        if: inputs.egress_mode == 'vpn'
+        continue-on-error: true
+        env:
+          FASTVPN_USER: ${{ secrets.FASTVPN_USER }}
+          FASTVPN_PASS: ${{ secrets.FASTVPN_PASS }}
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq openvpn curl jq ca-certificates >/dev/null
+          VPN_PROFILE="profiles/DE.ovpn" VPN_EXPECT_COUNTRY="DE" bash scripts/vpn.sh || true
+      - name: Admin strike
+        run: node scripts/strike.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: wukong-evidence
+          path: evidence.json
+          retention-days: 1
