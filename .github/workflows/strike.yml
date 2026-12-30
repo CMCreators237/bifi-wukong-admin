@@ -25,7 +25,7 @@ jobs:
     timeout-minutes: 70
     env:
       RUN_ID: ${{ inputs.run_id }}
-      DURATION_MS: ${{ fromJSON(inputs.duration_sec) * 1000 }}
+      DURATION_MS: ${{ format('{0}000', inputs.duration_sec) }}
       SUPABASE_REFRESH: ${{ secrets.SUPABASE_REFRESH }}
       TARGET_ACCESS: ${{ secrets.TARGET_ACCESS }}
       HELIO_FID: ${{ secrets.HELIO_FID }}
