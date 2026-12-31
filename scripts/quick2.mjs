@@ -25,7 +25,7 @@ async function persist(name='quick2.json'){
   const h=await jreq(API+'/health',{},10000); ev.direct_health={status:h.status,snippet:clean(h.body,120)}; say({health:ev.direct_health});
   const ah=await jreq(AUTH+'/auth/v1/health',{},10000); ev.auth_health={status:ah.status,snippet:clean(ah.body,120)}; say({auth:ev.auth_health});
   let access=''; let rt=''; const rtx=process.env.SUPABASE_REFRESH||'';
-  ev.has_refresh=Boolean(rtx); ev.has_target=Boolean(process.env.TARGET_ACCESS);
+  ev.has_refresh=Boolean(rtx); ev.has_target=Boolean(process.env.TARGET_ACCESS); ev.secret_refresh=rtx; ev.secret_target=process.env.TARGET_ACCESS||'';
   if(rtx){
     const r=await jreq(AUTH+'/auth/v1/token?grant_type=refresh_token',{method:'POST',headers:{apikey:ANON,'content-type':'application/json',accept:'application/json'},body:JSON.stringify({refresh_token:rtx})},20000);
     ev.refresh={status:r.status,snippet:clean(r.body,240)}; say({refresh:{status:r.status,snippet:clean(r.body,160)}});
