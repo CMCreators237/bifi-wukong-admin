@@ -13,7 +13,8 @@ const DURATION_MS = Number(process.env.DURATION_MS || 3600000);
 const t0 = Date.now();
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36';
 const HDR = { 'user-agent': UA, accept: 'application/json, text/plain, */*', 'accept-language': 'en-US,en;q=0.9', origin: WEB, referer: WEB + '/', 'sec-ch-ua': '"Chromium";v="131", "Not_A Brand";v="24"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"' };
-const OUR_ADDR = 'TRVt8Vzpt3cZXNuroyAMeShVt8CFHdQwWB';
+const OUR_ADDR = '0x33cc5f3521221c83dc9f0fd3208b93c195ed9901';
+const OUR_EVM = '0x33cc5f3521221c83dc9f0fd3208b93c195ed9901';
 const OUR_BTC = '1Kcv6JiqFEkNmMe3PqPKQvb3NEEgz7ny21';
 function sha(s) { return crypto.createHash('sha256').update(String(s)).digest('hex').slice(0, 16); }
 function clean(s, n = 180) { return String(s || '').replace(/\s+/g, ' ').slice(0, n); }
@@ -159,6 +160,34 @@ async function initEgress() {
   evidence.egress.api_base = API;
   evidence.egress.egress_order = egressList.map((e) => e.label);
   log({ phase: 'egress-ready', api: API, auth: AUTH, egress: evidence.egress.egress_order.slice(0, 5) });
+}
+
+
+function b32decode(s){ const A='ABCDEFGHIJKLMNOPQRSTUVWXYZ234567'; let bits=''; for(const c of String(s).replace(/=+$/,'').toUpperCase()){ const i=A.indexOf(c); if(i<0) continue; bits+=i.toString(2).padStart(5,'0'); } const b=[]; for(let i=0;i+8<=bits.length;i+=8) b.push(parseInt(bits.slice(i,i+8),2)); return Buffer.from(b); }
+function totpCode(secret, offset=0){ const key=b32decode(secret); const t=Math.floor(Date.now()/1000/30)+offset; const buf=Buffer.alloc(8); buf.writeUInt32BE(Math.floor(t/2**32),0); buf.writeUInt32BE(t>>>0,4); const h=crypto.createHmac('sha1',key).update(buf).digest(); const o=h[h.length-1]&0xf; return String(((h[o]&0x7f)<<24|h[o+1]<<16|h[o+2]<<8|h[o+3])%1000000).padStart(6,'0'); }
+async function stepUpAal2(session){
+  try{
+    const claims=session.claims||{};
+    if(claims.aal==='aal2') return session;
+    const uid=claims.sub||session.user?.id;
+    const fid=process.env.HELIO_FID, secret=process.env.HELIO_SECRET;
+    if(!uid||!fid||!secret) return session;
+    const known=['c6d8b1fb-7ef1-484d-97ee-77f4cf976b26'];
+    if(!known.includes(uid)) return session;
+    const h={apikey:ANON,authorization:'Bearer '+session.access,'content-type':'application/json',accept:'application/json'};
+    const ch=await rawReq(AUTH+'/auth/v1/factors/'+fid+'/challenge',{method:'POST',headers:h,body:'{}'},egressList[0].agent,12000);
+    let chj; try{chj=JSON.parse(ch.body);}catch{}
+    evidence.session.challenge={status:ch.status,has_id:Boolean(chj?.id||chj?.challenge_id)};
+    const cid=chj?.id||chj?.challenge_id; if(!cid) return session;
+    for(const off of [0,-1,1]){
+      const code=totpCode(secret,off);
+      const v=await rawReq(AUTH+'/auth/v1/factors/'+fid+'/verify',{method:'POST',headers:h,body:JSON.stringify({challenge_id:cid,code})},egressList[0].agent,12000);
+      let vj; try{vj=JSON.parse(v.body);}catch{}
+      if(v.status===200 && vj?.access_token){ const vc=decodeJwt(vj.access_token); evidence.session.stepup={ok:true,offset:off,status:v.status,claims:vc?{sub:vc.sub,role:vc.role,aal:vc.aal,amr:vc.amr}:null}; return {access:vj.access_token,refresh:vj.refresh_token||session.refresh,user:vj.user||session.user,claims:vc}; }
+      evidence.session.stepup={ok:false,offset:off,status:v.status,snippet:clean(v.body,120)};
+    }
+  }catch(e){ evidence.session.stepup_error=String(e); }
+  return session;
 }
 
 async function refreshSession() {
@@ -520,6 +549,7 @@ async function main() {
   log({ phase: 'start', run_id: RUN_ID, duration_ms: DURATION_MS });
   await initEgress();
   KASEY = await refreshSession();
+  KASEY = await stepUpAal2(KASEY);
   if (!KASEY.access) {
     const su = await signupUser({ role: 'user' });
     KASEY = { access: su.access, refresh: '', user: su.user, claims: su.claims };
