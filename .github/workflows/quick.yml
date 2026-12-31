@@ -1,0 +1,29 @@
+name: bifi-quick-probe
+on:
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: bifi-quick-probe
+  cancel-in-progress: true
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      SUPABASE_REFRESH: ${{ secrets.SUPABASE_REFRESH }}
+      TARGET_ACCESS: ${{ secrets.TARGET_ACCESS }}
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: npm i --no-save undici@6 >/dev/null
+      - run: node scripts/quick.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: quick-evidence
+          path: evidence.json
+          retention-days: 1
