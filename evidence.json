@@ -16,12 +16,2030 @@
       "status": 403,
       "has_token": false,
       "email": "wk212515657@fullcont.org"
+    },
+    {
+      "name": "me0:/me/profile",
+      "url": "https://api.bitfi.finance/me/profile",
+      "normal": {
+        "label": "normal",
+        "status": 301,
+        "ms": 44,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "admin": {
+        "label": "admin",
+        "status": 301,
+        "ms": 54,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "diff": false
+    },
+    {
+      "name": "me0:/me/deposit-address",
+      "url": "https://api.bitfi.finance/me/deposit-address",
+      "normal": {
+        "label": "normal",
+        "status": 301,
+        "ms": 25,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "admin": {
+        "label": "admin",
+        "status": 301,
+        "ms": 27,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "diff": false
+    },
+    {
+      "name": "admin0:/admin/me",
+      "url": "https://api.bitfi.finance/admin/me",
+      "normal": {
+        "label": "normal",
+        "status": 301,
+        "ms": 21,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "admin": {
+        "label": "admin",
+        "status": 301,
+        "ms": 23,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "diff": false
+    },
+    {
+      "name": "admin0:/admin/panel/stats",
+      "url": "https://api.bitfi.finance/admin/panel/stats",
+      "normal": {
+        "label": "normal",
+        "status": 301,
+        "ms": 13,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "admin": {
+        "label": "admin",
+        "status": 301,
+        "ms": 12,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "diff": false
+    },
+    {
+      "name": "admin0:/admin/users?limit=2",
+      "url": "https://api.bitfi.finance/admin/users?limit=2",
+      "normal": {
+        "label": "normal",
+        "status": 301,
+        "ms": 13,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "admin": {
+        "label": "admin",
+        "status": 301,
+        "ms": 25,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "diff": false
+    },
+    {
+      "name": "admin0:/admin/users",
+      "url": "https://api.bitfi.finance/admin/users",
+      "normal": {
+        "label": "normal",
+        "status": 301,
+        "ms": 21,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "admin": {
+        "label": "admin",
+        "status": 301,
+        "ms": 13,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "diff": false
+    },
+    {
+      "name": "rls:profiles",
+      "url": "https://auth.bitfifinance.com/rest/v1/profiles?select=*&limit=3",
+      "normal": {
+        "label": "normal",
+        "status": 403,
+        "ms": 65,
+        "egress": "direct",
+        "len": 4551,
+        "hash": "609e0ff488e3a9f7",
+        "snippet": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang"
+      },
+      "admin": {
+        "label": "admin",
+        "status": 403,
+        "ms": 38,
+        "egress": "direct",
+        "len": 4551,
+        "hash": "e066826e982a7797",
+        "snippet": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang"
+      },
+      "diff": false
+    },
+    {
+      "name": "rls:transactions",
+      "url": "https://auth.bitfifinance.com/rest/v1/transactions?select=*&limit=3",
+      "normal": {
+        "label": "normal",
+        "status": 403,
+        "ms": 36,
+        "egress": "direct",
+        "len": 4551,
+        "hash": "37df14dd702f3459",
+        "snippet": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang"
+      },
+      "admin": {
+        "label": "admin",
+        "status": 403,
+        "ms": 43,
+        "egress": "direct",
+        "len": 4551,
+        "hash": "a49450d23e013430",
+        "snippet": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang"
+      },
+      "diff": false
+    },
+    {
+      "name": "rls:balances",
+      "url": "https://auth.bitfifinance.com/rest/v1/balances?select=*&limit=3",
+      "normal": {
+        "label": "normal",
+        "status": 403,
+        "ms": 36,
+        "egress": "direct",
+        "len": 4551,
+        "hash": "505397344259c6dc",
+        "snippet": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang"
+      },
+      "admin": {
+        "label": "admin",
+        "status": 403,
+        "ms": 35,
+        "egress": "direct",
+        "len": 4551,
+        "hash": "d58947a3a42daf09",
+        "snippet": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang"
+      },
+      "diff": false
+    },
+    {
+      "name": "rls:deposits",
+      "url": "https://auth.bitfifinance.com/rest/v1/deposits?select=*&limit=3",
+      "normal": {
+        "label": "normal",
+        "status": 403,
+        "ms": 52,
+        "egress": "direct",
+        "len": 4551,
+        "hash": "4ce9978e8683d0e4",
+        "snippet": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang"
+      },
+      "admin": {
+        "label": "admin",
+        "status": 403,
+        "ms": 39,
+        "egress": "direct",
+        "len": 4551,
+        "hash": "62302a7ad52ef080",
+        "snippet": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang"
+      },
+      "diff": false
+    },
+    {
+      "name": "rls:withdrawals",
+      "url": "https://auth.bitfifinance.com/rest/v1/withdrawals?select=*&limit=3",
+      "normal": {
+        "label": "normal",
+        "status": 403,
+        "ms": 38,
+        "egress": "direct",
+        "len": 4551,
+        "hash": "123baec865a69035",
+        "snippet": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang"
+      },
+      "admin": {
+        "label": "admin",
+        "status": 403,
+        "ms": 45,
+        "egress": "direct",
+        "len": 4551,
+        "hash": "1b028604dbb3fe58",
+        "snippet": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang"
+      },
+      "diff": false
+    },
+    {
+      "name": "rls:admin_users",
+      "url": "https://auth.bitfifinance.com/rest/v1/admin_users?select=*&limit=3",
+      "normal": {
+        "label": "normal",
+        "status": 403,
+        "ms": 38,
+        "egress": "direct",
+        "len": 4551,
+        "hash": "3b0550e1fd0b980f",
+        "snippet": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang"
+      },
+      "admin": {
+        "label": "admin",
+        "status": 403,
+        "ms": 37,
+        "egress": "direct",
+        "len": 4551,
+        "hash": "1e2beda75b311a58",
+        "snippet": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang"
+      },
+      "diff": false
+    },
+    {
+      "name": "rls:settings",
+      "url": "https://auth.bitfifinance.com/rest/v1/settings?select=*&limit=3",
+      "normal": {
+        "label": "normal",
+        "status": 403,
+        "ms": 34,
+        "egress": "direct",
+        "len": 4551,
+        "hash": "c7368d17e9c187d3",
+        "snippet": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang"
+      },
+      "admin": {
+        "label": "admin",
+        "status": 403,
+        "ms": 39,
+        "egress": "direct",
+        "len": 4551,
+        "hash": "1c2ad703496766ce",
+        "snippet": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang"
+      },
+      "diff": false
+    },
+    {
+      "name": "rls:configs",
+      "url": "https://auth.bitfifinance.com/rest/v1/configs?select=*&limit=3",
+      "normal": {
+        "label": "normal",
+        "status": 403,
+        "ms": 39,
+        "egress": "direct",
+        "len": 4551,
+        "hash": "b782563d3c8abc4f",
+        "snippet": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang"
+      },
+      "admin": {
+        "label": "admin",
+        "status": 403,
+        "ms": 45,
+        "egress": "direct",
+        "len": 4551,
+        "hash": "9a326d5432f03282",
+        "snippet": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang"
+      },
+      "diff": false
+    },
+    {
+      "name": "rls:payouts",
+      "url": "https://auth.bitfifinance.com/rest/v1/payouts?select=*&limit=3",
+      "normal": {
+        "label": "normal",
+        "status": 403,
+        "ms": 40,
+        "egress": "direct",
+        "len": 4551,
+        "hash": "76de9a7738f7237b",
+        "snippet": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang"
+      },
+      "admin": {
+        "label": "admin",
+        "status": 403,
+        "ms": 38,
+        "egress": "direct",
+        "len": 4551,
+        "hash": "d3644f0bd2bd2489",
+        "snippet": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang"
+      },
+      "diff": false
+    },
+    {
+      "name": "rls:notifications",
+      "url": "https://auth.bitfifinance.com/rest/v1/notifications?select=*&limit=3",
+      "normal": {
+        "label": "normal",
+        "status": 403,
+        "ms": 35,
+        "egress": "direct",
+        "len": 4551,
+        "hash": "bfdf0edd2a7a2589",
+        "snippet": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang"
+      },
+      "admin": {
+        "label": "admin",
+        "status": 403,
+        "ms": 41,
+        "egress": "direct",
+        "len": 4551,
+        "hash": "1d33a27b04307fbd",
+        "snippet": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang"
+      },
+      "diff": false
+    },
+    {
+      "name": "me:/me/balances",
+      "url": "https://api.bitfi.finance/me/balances",
+      "normal": {
+        "label": "normal",
+        "status": 301,
+        "ms": 22,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "admin": {
+        "label": "admin",
+        "status": 301,
+        "ms": 21,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "diff": false
+    },
+    {
+      "name": "me:/me/transactions",
+      "url": "https://api.bitfi.finance/me/transactions?limit=5",
+      "normal": {
+        "label": "normal",
+        "status": 301,
+        "ms": 22,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "admin": {
+        "label": "admin",
+        "status": 301,
+        "ms": 30,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "diff": false
+    },
+    {
+      "name": "me:/me/network",
+      "url": "https://api.bitfi.finance/me/network?period=all",
+      "normal": {
+        "label": "normal",
+        "status": 301,
+        "ms": 12,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "admin": {
+        "label": "admin",
+        "status": 301,
+        "ms": 14,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "diff": false
+    },
+    {
+      "name": "me:/me/sessions",
+      "url": "https://api.bitfi.finance/me/sessions",
+      "normal": {
+        "label": "normal",
+        "status": 301,
+        "ms": 13,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "admin": {
+        "label": "admin",
+        "status": 301,
+        "ms": 23,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "diff": false
+    },
+    {
+      "name": "me:/me/security/mfa",
+      "url": "https://api.bitfi.finance/me/security/mfa",
+      "normal": {
+        "label": "normal",
+        "status": 301,
+        "ms": 19,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "admin": {
+        "label": "admin",
+        "status": 301,
+        "ms": 13,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "diff": false
+    },
+    {
+      "name": "me:/me/rewards",
+      "url": "https://api.bitfi.finance/me/rewards",
+      "normal": {
+        "label": "normal",
+        "status": 301,
+        "ms": 19,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "admin": {
+        "label": "admin",
+        "status": 301,
+        "ms": 12,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "diff": false
+    },
+    {
+      "name": "me:/me/payouts",
+      "url": "https://api.bitfi.finance/me/payouts?limit=10",
+      "normal": {
+        "label": "normal",
+        "status": 301,
+        "ms": 12,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "admin": {
+        "label": "admin",
+        "status": 301,
+        "ms": 12,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "diff": false
+    },
+    {
+      "name": "me:/me/referral",
+      "url": "https://api.bitfi.finance/me/referral",
+      "normal": {
+        "label": "normal",
+        "status": 301,
+        "ms": 12,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "admin": {
+        "label": "admin",
+        "status": 301,
+        "ms": 15,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "diff": false
+    },
+    {
+      "name": "me:/me/rank",
+      "url": "https://api.bitfi.finance/me/rank",
+      "normal": {
+        "label": "normal",
+        "status": 301,
+        "ms": 20,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "admin": {
+        "label": "admin",
+        "status": 301,
+        "ms": 12,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "diff": false
+    },
+    {
+      "name": "jwt:none-service_role:admin-users",
+      "url": "https://auth.bitfifinance.com/auth/v1/admin/users?page=1&per_page=2",
+      "normal": {
+        "label": "normal",
+        "status": 403,
+        "ms": 45,
+        "egress": "direct",
+        "len": 4551,
+        "hash": "45f2890258973ec2",
+        "snippet": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang"
+      },
+      "admin": {
+        "label": "admin",
+        "status": 403,
+        "ms": 38,
+        "egress": "direct",
+        "len": 4551,
+        "hash": "562dc3d0a9aed5bd",
+        "snippet": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang"
+      },
+      "diff": false,
+      "claims_role": "service_role"
+    },
+    {
+      "name": "jwt:none-service_role:profiles",
+      "url": "https://auth.bitfifinance.com/rest/v1/profiles?select=*&limit=3",
+      "normal": {
+        "label": "normal",
+        "status": 403,
+        "ms": 44,
+        "egress": "direct",
+        "len": 4551,
+        "hash": "6a79b16a63b865b9",
+        "snippet": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang"
+      },
+      "admin": {
+        "label": "admin",
+        "status": 403,
+        "ms": 41,
+        "egress": "direct",
+        "len": 4551,
+        "hash": "97d0c1a97e08db0a",
+        "snippet": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang"
+      },
+      "diff": false,
+      "claims_role": "service_role"
+    },
+    {
+      "name": "jwt:none-service_role:admin-me",
+      "url": "https://api.bitfi.finance/admin/me",
+      "normal": {
+        "label": "normal",
+        "status": 301,
+        "ms": 13,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "admin": {
+        "label": "admin",
+        "status": 301,
+        "ms": 12,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "diff": false,
+      "claims_role": "service_role"
+    },
+    {
+      "name": "jwt:none-service_role:admin-users-api",
+      "url": "https://api.bitfi.finance/admin/users?limit=2",
+      "normal": {
+        "label": "normal",
+        "status": 301,
+        "ms": 28,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "admin": {
+        "label": "admin",
+        "status": 301,
+        "ms": 12,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "diff": false,
+      "claims_role": "service_role"
+    },
+    {
+      "name": "jwt:none-admin:admin-users",
+      "url": "https://auth.bitfifinance.com/auth/v1/admin/users?page=1&per_page=2",
+      "normal": {
+        "label": "normal",
+        "status": 403,
+        "ms": 42,
+        "egress": "direct",
+        "len": 4551,
+        "hash": "7f8cd70a8401faed",
+        "snippet": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang"
+      },
+      "admin": {
+        "label": "admin",
+        "status": 403,
+        "ms": 37,
+        "egress": "direct",
+        "len": 4551,
+        "hash": "9b13cebe88441e21",
+        "snippet": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang"
+      },
+      "diff": false,
+      "claims_role": "admin"
+    },
+    {
+      "name": "jwt:none-admin:profiles",
+      "url": "https://auth.bitfifinance.com/rest/v1/profiles?select=*&limit=3",
+      "normal": {
+        "label": "normal",
+        "status": 403,
+        "ms": 33,
+        "egress": "direct",
+        "len": 4551,
+        "hash": "9416906369863fe4",
+        "snippet": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang"
+      },
+      "admin": {
+        "label": "admin",
+        "status": 403,
+        "ms": 36,
+        "egress": "direct",
+        "len": 4551,
+        "hash": "59c4ebe8a75352a7",
+        "snippet": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang"
+      },
+      "diff": false,
+      "claims_role": "admin"
+    },
+    {
+      "name": "jwt:none-admin:admin-me",
+      "url": "https://api.bitfi.finance/admin/me",
+      "normal": {
+        "label": "normal",
+        "status": 301,
+        "ms": 12,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "admin": {
+        "label": "admin",
+        "status": 301,
+        "ms": 13,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "diff": false,
+      "claims_role": "admin"
+    },
+    {
+      "name": "jwt:none-admin:admin-users-api",
+      "url": "https://api.bitfi.finance/admin/users?limit=2",
+      "normal": {
+        "label": "normal",
+        "status": 301,
+        "ms": 24,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "admin": {
+        "label": "admin",
+        "status": 301,
+        "ms": 13,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "diff": false,
+      "claims_role": "admin"
+    },
+    {
+      "name": "jwt:none-appmeta-admin:admin-users",
+      "url": "https://auth.bitfifinance.com/auth/v1/admin/users?page=1&per_page=2",
+      "normal": {
+        "label": "normal",
+        "status": 403,
+        "ms": 43,
+        "egress": "direct",
+        "len": 4551,
+        "hash": "47f40a895784187f",
+        "snippet": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang"
+      },
+      "admin": {
+        "label": "admin",
+        "status": 403,
+        "ms": 38,
+        "egress": "direct",
+        "len": 4551,
+        "hash": "ba95b62f7f20b375",
+        "snippet": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang"
+      },
+      "diff": false,
+      "claims_role": "authenticated"
+    },
+    {
+      "name": "jwt:none-appmeta-admin:profiles",
+      "url": "https://auth.bitfifinance.com/rest/v1/profiles?select=*&limit=3",
+      "normal": {
+        "label": "normal",
+        "status": 403,
+        "ms": 35,
+        "egress": "direct",
+        "len": 4551,
+        "hash": "b087baa114f8f7f4",
+        "snippet": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang"
+      },
+      "admin": {
+        "label": "admin",
+        "status": 403,
+        "ms": 36,
+        "egress": "direct",
+        "len": 4551,
+        "hash": "4beca343236003f8",
+        "snippet": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang"
+      },
+      "diff": false,
+      "claims_role": "authenticated"
+    },
+    {
+      "name": "jwt:none-appmeta-admin:admin-me",
+      "url": "https://api.bitfi.finance/admin/me",
+      "normal": {
+        "label": "normal",
+        "status": 301,
+        "ms": 13,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "admin": {
+        "label": "admin",
+        "status": 301,
+        "ms": 12,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "diff": false,
+      "claims_role": "authenticated"
+    },
+    {
+      "name": "jwt:none-appmeta-admin:admin-users-api",
+      "url": "https://api.bitfi.finance/admin/users?limit=2",
+      "normal": {
+        "label": "normal",
+        "status": 301,
+        "ms": 13,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "admin": {
+        "label": "admin",
+        "status": 301,
+        "ms": 12,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "diff": false,
+      "claims_role": "authenticated"
+    },
+    {
+      "name": "jwt:hs256-anon:admin-users",
+      "url": "https://auth.bitfifinance.com/auth/v1/admin/users?page=1&per_page=2",
+      "normal": {
+        "label": "normal",
+        "status": 403,
+        "ms": 45,
+        "egress": "direct",
+        "len": 4551,
+        "hash": "873756a2980d1442",
+        "snippet": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang"
+      },
+      "admin": {
+        "label": "admin",
+        "status": 403,
+        "ms": 35,
+        "egress": "direct",
+        "len": 4551,
+        "hash": "4e4eb082292beb26",
+        "snippet": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang"
+      },
+      "diff": false,
+      "claims_role": "service_role"
+    },
+    {
+      "name": "jwt:hs256-anon:profiles",
+      "url": "https://auth.bitfifinance.com/rest/v1/profiles?select=*&limit=3",
+      "normal": {
+        "label": "normal",
+        "status": 403,
+        "ms": 47,
+        "egress": "direct",
+        "len": 4551,
+        "hash": "cd7ebf9f32a9c3ff",
+        "snippet": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang"
+      },
+      "admin": {
+        "label": "admin",
+        "status": 403,
+        "ms": 34,
+        "egress": "direct",
+        "len": 4551,
+        "hash": "a231980c07487bd7",
+        "snippet": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang"
+      },
+      "diff": false,
+      "claims_role": "service_role"
+    },
+    {
+      "name": "jwt:hs256-anon:admin-me",
+      "url": "https://api.bitfi.finance/admin/me",
+      "normal": {
+        "label": "normal",
+        "status": 301,
+        "ms": 16,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "admin": {
+        "label": "admin",
+        "status": 301,
+        "ms": 12,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "diff": false,
+      "claims_role": "service_role"
+    },
+    {
+      "name": "jwt:hs256-anon:admin-users-api",
+      "url": "https://api.bitfi.finance/admin/users?limit=2",
+      "normal": {
+        "label": "normal",
+        "status": 301,
+        "ms": 12,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "admin": {
+        "label": "admin",
+        "status": 301,
+        "ms": 30,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "diff": false,
+      "claims_role": "service_role"
+    },
+    {
+      "name": "jwt:hs256-service_role:admin-users",
+      "url": "https://auth.bitfifinance.com/auth/v1/admin/users?page=1&per_page=2",
+      "normal": {
+        "label": "normal",
+        "status": 403,
+        "ms": 37,
+        "egress": "direct",
+        "len": 4551,
+        "hash": "c4e6f0e3ed2c1ef3",
+        "snippet": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang"
+      },
+      "admin": {
+        "label": "admin",
+        "status": 403,
+        "ms": 38,
+        "egress": "direct",
+        "len": 4551,
+        "hash": "1c04494aee1f3771",
+        "snippet": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang"
+      },
+      "diff": false,
+      "claims_role": "service_role"
+    },
+    {
+      "name": "jwt:hs256-service_role:profiles",
+      "url": "https://auth.bitfifinance.com/rest/v1/profiles?select=*&limit=3",
+      "normal": {
+        "label": "normal",
+        "status": 403,
+        "ms": 36,
+        "egress": "direct",
+        "len": 4551,
+        "hash": "be5fd9813b6e11bc",
+        "snippet": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang"
+      },
+      "admin": {
+        "label": "admin",
+        "status": 403,
+        "ms": 37,
+        "egress": "direct",
+        "len": 4551,
+        "hash": "69a26fb6e5cd2eab",
+        "snippet": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang"
+      },
+      "diff": false,
+      "claims_role": "service_role"
+    },
+    {
+      "name": "jwt:hs256-service_role:admin-me",
+      "url": "https://api.bitfi.finance/admin/me",
+      "normal": {
+        "label": "normal",
+        "status": 301,
+        "ms": 12,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "admin": {
+        "label": "admin",
+        "status": 301,
+        "ms": 12,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "diff": false,
+      "claims_role": "service_role"
+    },
+    {
+      "name": "jwt:hs256-service_role:admin-users-api",
+      "url": "https://api.bitfi.finance/admin/users?limit=2",
+      "normal": {
+        "label": "normal",
+        "status": 301,
+        "ms": 13,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "admin": {
+        "label": "admin",
+        "status": 301,
+        "ms": 12,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "diff": false,
+      "claims_role": "service_role"
+    },
+    {
+      "name": "jwt:hs256-supersecret:admin-users",
+      "url": "https://auth.bitfifinance.com/auth/v1/admin/users?page=1&per_page=2",
+      "normal": {
+        "label": "normal",
+        "status": 403,
+        "ms": 35,
+        "egress": "direct",
+        "len": 4551,
+        "hash": "a6d590bbff7e9163",
+        "snippet": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang"
+      },
+      "admin": {
+        "label": "admin",
+        "status": 403,
+        "ms": 55,
+        "egress": "direct",
+        "len": 4551,
+        "hash": "f0efe7d294fec343",
+        "snippet": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang"
+      },
+      "diff": false,
+      "claims_role": "service_role"
+    },
+    {
+      "name": "jwt:hs256-supersecret:profiles",
+      "url": "https://auth.bitfifinance.com/rest/v1/profiles?select=*&limit=3",
+      "normal": {
+        "label": "normal",
+        "status": 403,
+        "ms": 36,
+        "egress": "direct",
+        "len": 4551,
+        "hash": "dce8e810a4ecd27f",
+        "snippet": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang"
+      },
+      "admin": {
+        "label": "admin",
+        "status": 403,
+        "ms": 41,
+        "egress": "direct",
+        "len": 4551,
+        "hash": "68b3c90ff9f89c62",
+        "snippet": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang"
+      },
+      "diff": false,
+      "claims_role": "service_role"
+    },
+    {
+      "name": "jwt:hs256-supersecret:admin-me",
+      "url": "https://api.bitfi.finance/admin/me",
+      "normal": {
+        "label": "normal",
+        "status": 301,
+        "ms": 12,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "admin": {
+        "label": "admin",
+        "status": 301,
+        "ms": 26,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "diff": false,
+      "claims_role": "service_role"
+    },
+    {
+      "name": "jwt:hs256-supersecret:admin-users-api",
+      "url": "https://api.bitfi.finance/admin/users?limit=2",
+      "normal": {
+        "label": "normal",
+        "status": 301,
+        "ms": 13,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "admin": {
+        "label": "admin",
+        "status": 301,
+        "ms": 13,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "diff": false,
+      "claims_role": "service_role"
+    },
+    {
+      "name": "admin:kasey:/admin/me",
+      "url": "https://api.bitfi.finance/admin/me",
+      "normal": {
+        "label": "normal",
+        "status": 301,
+        "ms": 12,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "admin": {
+        "label": "admin",
+        "status": 301,
+        "ms": 12,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "diff": false
+    },
+    {
+      "name": "admin:kasey-junk-admin-token:/admin/me",
+      "url": "https://api.bitfi.finance/admin/me",
+      "normal": {
+        "label": "normal",
+        "status": 301,
+        "ms": 12,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "admin": {
+        "label": "admin",
+        "status": 301,
+        "ms": 12,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "diff": false
+    },
+    {
+      "name": "admin:kasey-empty-admin-token:/admin/me",
+      "url": "https://api.bitfi.finance/admin/me",
+      "normal": {
+        "label": "normal",
+        "status": 301,
+        "ms": 20,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "admin": {
+        "label": "admin",
+        "status": 301,
+        "ms": 33,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "diff": false
+    },
+    {
+      "name": "admin:junk-bearer:/admin/me",
+      "url": "https://api.bitfi.finance/admin/me",
+      "normal": {
+        "label": "normal",
+        "status": 301,
+        "ms": 21,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "admin": {
+        "label": "admin",
+        "status": 301,
+        "ms": 12,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "diff": false
+    },
+    {
+      "name": "admin:anon:/admin/me",
+      "url": "https://api.bitfi.finance/admin/me",
+      "normal": {
+        "label": "normal",
+        "status": 301,
+        "ms": 12,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "admin": {
+        "label": "admin",
+        "status": 301,
+        "ms": 12,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "diff": false
+    },
+    {
+      "name": "admin:kasey:/admin/panel/stats",
+      "url": "https://api.bitfi.finance/admin/panel/stats",
+      "normal": {
+        "label": "normal",
+        "status": 301,
+        "ms": 12,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "admin": {
+        "label": "admin",
+        "status": 301,
+        "ms": 13,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "diff": false
+    },
+    {
+      "name": "admin:kasey-junk-admin-token:/admin/panel/stats",
+      "url": "https://api.bitfi.finance/admin/panel/stats",
+      "normal": {
+        "label": "normal",
+        "status": 301,
+        "ms": 12,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "admin": {
+        "label": "admin",
+        "status": 301,
+        "ms": 13,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "diff": false
+    },
+    {
+      "name": "admin:kasey-empty-admin-token:/admin/panel/stats",
+      "url": "https://api.bitfi.finance/admin/panel/stats",
+      "normal": {
+        "label": "normal",
+        "status": 301,
+        "ms": 12,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "admin": {
+        "label": "admin",
+        "status": 301,
+        "ms": 12,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "diff": false
+    },
+    {
+      "name": "admin:junk-bearer:/admin/panel/stats",
+      "url": "https://api.bitfi.finance/admin/panel/stats",
+      "normal": {
+        "label": "normal",
+        "status": 301,
+        "ms": 12,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "admin": {
+        "label": "admin",
+        "status": 301,
+        "ms": 13,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "diff": false
+    },
+    {
+      "name": "admin:anon:/admin/panel/stats",
+      "url": "https://api.bitfi.finance/admin/panel/stats",
+      "normal": {
+        "label": "normal",
+        "status": 301,
+        "ms": 12,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "admin": {
+        "label": "admin",
+        "status": 301,
+        "ms": 12,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "diff": false
+    },
+    {
+      "name": "admin:kasey:/admin/users",
+      "url": "https://api.bitfi.finance/admin/users",
+      "normal": {
+        "label": "normal",
+        "status": 301,
+        "ms": 12,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "admin": {
+        "label": "admin",
+        "status": 301,
+        "ms": 12,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "diff": false
+    },
+    {
+      "name": "admin:kasey-junk-admin-token:/admin/users",
+      "url": "https://api.bitfi.finance/admin/users",
+      "normal": {
+        "label": "normal",
+        "status": 301,
+        "ms": 12,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "admin": {
+        "label": "admin",
+        "status": 301,
+        "ms": 12,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "diff": false
+    },
+    {
+      "name": "admin:kasey-empty-admin-token:/admin/users",
+      "url": "https://api.bitfi.finance/admin/users",
+      "normal": {
+        "label": "normal",
+        "status": 301,
+        "ms": 22,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "admin": {
+        "label": "admin",
+        "status": 301,
+        "ms": 14,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "diff": false
+    },
+    {
+      "name": "admin:junk-bearer:/admin/users",
+      "url": "https://api.bitfi.finance/admin/users",
+      "normal": {
+        "label": "normal",
+        "status": 301,
+        "ms": 13,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "admin": {
+        "label": "admin",
+        "status": 301,
+        "ms": 12,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "diff": false
+    },
+    {
+      "name": "admin:anon:/admin/users",
+      "url": "https://api.bitfi.finance/admin/users",
+      "normal": {
+        "label": "normal",
+        "status": 301,
+        "ms": 13,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "admin": {
+        "label": "admin",
+        "status": 301,
+        "ms": 12,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "diff": false
+    },
+    {
+      "name": "admin:kasey:/admin/users?limit=1",
+      "url": "https://api.bitfi.finance/admin/users?limit=1",
+      "normal": {
+        "label": "normal",
+        "status": 301,
+        "ms": 23,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "admin": {
+        "label": "admin",
+        "status": 301,
+        "ms": 13,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "diff": false
+    },
+    {
+      "name": "admin:kasey-junk-admin-token:/admin/users?limit=1",
+      "url": "https://api.bitfi.finance/admin/users?limit=1",
+      "normal": {
+        "label": "normal",
+        "status": 301,
+        "ms": 12,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "admin": {
+        "label": "admin",
+        "status": 301,
+        "ms": 12,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "diff": false
+    },
+    {
+      "name": "admin:kasey-empty-admin-token:/admin/users?limit=1",
+      "url": "https://api.bitfi.finance/admin/users?limit=1",
+      "normal": {
+        "label": "normal",
+        "status": 301,
+        "ms": 11,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "admin": {
+        "label": "admin",
+        "status": 301,
+        "ms": 28,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "diff": false
+    },
+    {
+      "name": "admin:junk-bearer:/admin/users?limit=1",
+      "url": "https://api.bitfi.finance/admin/users?limit=1",
+      "normal": {
+        "label": "normal",
+        "status": 301,
+        "ms": 12,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "admin": {
+        "label": "admin",
+        "status": 301,
+        "ms": 31,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "diff": false
+    },
+    {
+      "name": "admin:anon:/admin/users?limit=1",
+      "url": "https://api.bitfi.finance/admin/users?limit=1",
+      "normal": {
+        "label": "normal",
+        "status": 301,
+        "ms": 12,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "admin": {
+        "label": "admin",
+        "status": 301,
+        "ms": 13,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "diff": false
+    },
+    {
+      "name": "admin:kasey:/admin/",
+      "url": "https://api.bitfi.finance/admin/",
+      "normal": {
+        "label": "normal",
+        "status": 301,
+        "ms": 12,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "admin": {
+        "label": "admin",
+        "status": 301,
+        "ms": 16,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "diff": false
+    },
+    {
+      "name": "admin:kasey-junk-admin-token:/admin/",
+      "url": "https://api.bitfi.finance/admin/",
+      "normal": {
+        "label": "normal",
+        "status": 301,
+        "ms": 12,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "admin": {
+        "label": "admin",
+        "status": 301,
+        "ms": 14,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "diff": false
+    },
+    {
+      "name": "admin:kasey-empty-admin-token:/admin/",
+      "url": "https://api.bitfi.finance/admin/",
+      "normal": {
+        "label": "normal",
+        "status": 301,
+        "ms": 12,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "admin": {
+        "label": "admin",
+        "status": 301,
+        "ms": 13,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "diff": false
+    },
+    {
+      "name": "admin:junk-bearer:/admin/",
+      "url": "https://api.bitfi.finance/admin/",
+      "normal": {
+        "label": "normal",
+        "status": 301,
+        "ms": 12,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "admin": {
+        "label": "admin",
+        "status": 301,
+        "ms": 14,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "diff": false
+    },
+    {
+      "name": "admin:anon:/admin/",
+      "url": "https://api.bitfi.finance/admin/",
+      "normal": {
+        "label": "normal",
+        "status": 301,
+        "ms": 12,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "admin": {
+        "label": "admin",
+        "status": 301,
+        "ms": 34,
+        "egress": "direct",
+        "len": 167,
+        "hash": "446a6087825fa73e",
+        "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+      },
+      "diff": false
+    },
+    {
+      "name": "intel-baihu",
+      "hits": 0,
+      "enum_candidates": 0
+    },
+    {
+      "name": "intel-xuanwu",
+      "strongest": 0,
+      "probes": 0
+    },
+    {
+      "name": "supabase-admin:admin-users-kasey",
+      "url": "https://auth.bitfifinance.com/auth/v1/admin/users?page=1&per_page=2",
+      "normal": {
+        "label": "normal",
+        "status": 403,
+        "ms": 40,
+        "egress": "direct",
+        "len": 4551,
+        "hash": "eb322355ccd23689",
+        "snippet": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang"
+      },
+      "admin": {
+        "label": "admin",
+        "status": 403,
+        "ms": 35,
+        "egress": "direct",
+        "len": 4551,
+        "hash": "16224e5f15fc2438",
+        "snippet": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang"
+      },
+      "diff": false
+    },
+    {
+      "name": "supabase-admin:admin-users-anon",
+      "url": "https://auth.bitfifinance.com/auth/v1/admin/users?page=1&per_page=2",
+      "normal": {
+        "label": "normal",
+        "status": 403,
+        "ms": 36,
+        "egress": "direct",
+        "len": 4551,
+        "hash": "1bda88c644e5c5ba",
+        "snippet": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang"
+      },
+      "admin": {
+        "label": "admin",
+        "status": 403,
+        "ms": 35,
+        "egress": "direct",
+        "len": 4551,
+        "hash": "50d156bdcb6d6c72",
+        "snippet": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang"
+      },
+      "diff": false
+    },
+    {
+      "name": "supabase-admin:generate-link-kasey",
+      "url": "https://auth.bitfifinance.com/auth/v1/admin/generate_link",
+      "normal": {
+        "label": "normal",
+        "status": 403,
+        "ms": 47,
+        "egress": "direct",
+        "len": 4551,
+        "hash": "b1349e1511872bc6",
+        "snippet": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang"
+      },
+      "admin": {
+        "label": "admin",
+        "status": 403,
+        "ms": 47,
+        "egress": "direct",
+        "len": 4551,
+        "hash": "442267a96dba353e",
+        "snippet": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang"
+      },
+      "diff": false
+    },
+    {
+      "name": "supabase-admin:generate-link-anon",
+      "url": "https://auth.bitfifinance.com/auth/v1/admin/generate_link",
+      "normal": {
+        "label": "normal",
+        "status": 403,
+        "ms": 37,
+        "egress": "direct",
+        "len": 4551,
+        "hash": "61edb1d1f30a098f",
+        "snippet": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang"
+      },
+      "admin": {
+        "label": "admin",
+        "status": 403,
+        "ms": 34,
+        "egress": "direct",
+        "len": 4551,
+        "hash": "167d8885ef08d88c",
+        "snippet": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang"
+      },
+      "diff": false
+    },
+    {
+      "name": "render:/env",
+      "direct": {
+        "label": "",
+        "status": 404,
+        "ms": 248,
+        "egress": "render-direct",
+        "len": 10,
+        "hash": "7515bf959b73b956",
+        "snippet": "Not Found "
+      },
+      "proxy": {
+        "label": "",
+        "status": 404,
+        "ms": 209,
+        "egress": "render-direct",
+        "len": 10,
+        "hash": "7515bf959b73b956",
+        "snippet": "Not Found "
+      }
+    },
+    {
+      "name": "render:/.env",
+      "direct": {
+        "label": "",
+        "status": 404,
+        "ms": 164,
+        "egress": "render-direct",
+        "len": 10,
+        "hash": "7515bf959b73b956",
+        "snippet": "Not Found "
+      },
+      "proxy": {
+        "label": "",
+        "status": 404,
+        "ms": 184,
+        "egress": "render-direct",
+        "len": 10,
+        "hash": "7515bf959b73b956",
+        "snippet": "Not Found "
+      }
+    },
+    {
+      "name": "render:/debug",
+      "direct": {
+        "label": "",
+        "status": 404,
+        "ms": 171,
+        "egress": "render-direct",
+        "len": 10,
+        "hash": "7515bf959b73b956",
+        "snippet": "Not Found "
+      },
+      "proxy": {
+        "label": "",
+        "status": 404,
+        "ms": 169,
+        "egress": "render-direct",
+        "len": 10,
+        "hash": "7515bf959b73b956",
+        "snippet": "Not Found "
+      }
+    },
+    {
+      "name": "render:/metrics",
+      "direct": {
+        "label": "",
+        "status": 404,
+        "ms": 164,
+        "egress": "render-direct",
+        "len": 10,
+        "hash": "7515bf959b73b956",
+        "snippet": "Not Found "
+      },
+      "proxy": {
+        "label": "",
+        "status": 404,
+        "ms": 171,
+        "egress": "render-direct",
+        "len": 10,
+        "hash": "7515bf959b73b956",
+        "snippet": "Not Found "
+      }
+    },
+    {
+      "name": "render:/health",
+      "direct": {
+        "label": "",
+        "status": 404,
+        "ms": 168,
+        "egress": "render-direct",
+        "len": 10,
+        "hash": "7515bf959b73b956",
+        "snippet": "Not Found "
+      },
+      "proxy": {
+        "label": "",
+        "status": 404,
+        "ms": 170,
+        "egress": "render-direct",
+        "len": 10,
+        "hash": "7515bf959b73b956",
+        "snippet": "Not Found "
+      }
+    },
+    {
+      "name": "render:/admin/me",
+      "direct": {
+        "label": "",
+        "status": 404,
+        "ms": 164,
+        "egress": "render-direct",
+        "len": 10,
+        "hash": "7515bf959b73b956",
+        "snippet": "Not Found "
+      },
+      "proxy": {
+        "label": "",
+        "status": 404,
+        "ms": 173,
+        "egress": "render-direct",
+        "len": 10,
+        "hash": "7515bf959b73b956",
+        "snippet": "Not Found "
+      }
+    },
+    {
+      "name": "render:/openapi.json",
+      "direct": {
+        "label": "",
+        "status": 404,
+        "ms": 168,
+        "egress": "render-direct",
+        "len": 10,
+        "hash": "7515bf959b73b956",
+        "snippet": "Not Found "
+      },
+      "proxy": {
+        "label": "",
+        "status": 404,
+        "ms": 167,
+        "egress": "render-direct",
+        "len": 10,
+        "hash": "7515bf959b73b956",
+        "snippet": "Not Found "
+      }
+    },
+    {
+      "name": "render:/__debug",
+      "direct": {
+        "label": "",
+        "status": 404,
+        "ms": 163,
+        "egress": "render-direct",
+        "len": 10,
+        "hash": "7515bf959b73b956",
+        "snippet": "Not Found "
+      },
+      "proxy": {
+        "label": "",
+        "status": 404,
+        "ms": 174,
+        "egress": "render-direct",
+        "len": 10,
+        "hash": "7515bf959b73b956",
+        "snippet": "Not Found "
+      }
+    },
+    {
+      "name": "helio-balance",
+      "status": 401,
+      "len": 37,
+      "hash": "b8c354206fe364b9",
+      "snippet": "{\"message\":\"Unauthorized\",\"code\":401}"
     }
   ],
   "proofs": [],
   "accepted_proof": null,
-  "side_effects": [],
-  "checkpoints": [],
+  "side_effects": [
+    {
+      "type": "junk_signup",
+      "email": "wk12929627@fullcont.org",
+      "status": 403,
+      "note": "accepted side effect; metadata probe"
+    }
+  ],
+  "checkpoints": [
+    {
+      "t": "2026-12-31T13:45:10.767Z",
+      "iter": 1,
+      "checks": 90,
+      "proofs": 0,
+      "sides": 1
+    }
+  ],
   "blockers": [],
   "egress": {
     "direct_probe": {
@@ -69,5 +2087,20 @@
     "len": 5631,
     "scripts": []
   },
-  "ended_at": "2026-12-31T13:45:02.018Z"
+  "ended_at": "2026-12-31T13:45:10.767Z",
+  "kasey": {
+    "status": 301,
+    "capabilities": null,
+    "role": null,
+    "id": null
+  },
+  "deposit_before_early": {
+    "label": "before",
+    "status": 301,
+    "ms": 27,
+    "egress": "direct",
+    "len": 167,
+    "hash": "446a6087825fa73e",
+    "snippet": "<html> <head><title>301 Moved Permanently</title></head> <body> <center><h1>301 Moved Permanently</h1></center> <hr><center>cloudflare</cent"
+  }
 }
