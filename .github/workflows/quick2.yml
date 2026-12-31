@@ -1,0 +1,28 @@
+name: bifi-quick2
+on:
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: bifi-quick2
+  cancel-in-progress: true
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      SUPABASE_REFRESH: ${{ secrets.SUPABASE_REFRESH }}
+      TARGET_ACCESS: ${{ secrets.TARGET_ACCESS }}
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node scripts/quick2.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: quick2
+          path: quick2.json
+          retention-days: 1
