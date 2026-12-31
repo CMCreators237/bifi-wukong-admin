@@ -9267,6 +9267,11 @@
       "checks": 404,
       "proofs": 0,
       "sides": 1
+    },
+    {
+      "t": "2026-12-31T14:40:58.855Z",
+      "final": true,
+      "note": "no two-egress privileged proof; best partial evidence recorded"
     }
   ],
   "blockers": [],
@@ -9316,7 +9321,7 @@
     "len": 5631,
     "scripts": []
   },
-  "ended_at": "2026-12-31T14:40:56.688Z",
+  "ended_at": "2026-12-31T14:40:58.855Z",
   "kasey": {
     "status": 301,
     "capabilities": null,
