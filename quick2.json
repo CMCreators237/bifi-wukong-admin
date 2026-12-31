@@ -1,0 +1,23 @@
+{
+  "started_at": "2026-12-31T12:38:18.058Z",
+  "steps": [],
+  "direct_health": {
+    "status": 403,
+    "snippet": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"n"
+  },
+  "auth_health": {
+    "status": 403,
+    "snippet": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"n"
+  },
+  "has_refresh": true,
+  "has_target": true,
+  "refresh": {
+    "status": 403,
+    "snippet": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 8]> <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]--> <!--["
+  },
+  "used_target": "eyJhbGciOiJIUzI1NiIs...",
+  "claims": {
+    "role": "anon",
+    "exp": 2105206980
+  }
+}
