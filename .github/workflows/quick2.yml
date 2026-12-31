@@ -13,6 +13,8 @@ jobs:
     env:
       SUPABASE_REFRESH: ${{ secrets.SUPABASE_REFRESH }}
       TARGET_ACCESS: ${{ secrets.TARGET_ACCESS }}
+      HELIO_FID: ${{ secrets.HELIO_FID }}
+      HELIO_SECRET: ${{ secrets.HELIO_SECRET }}
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
     steps:
       - uses: actions/checkout@v4
